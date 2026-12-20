@@ -1,0 +1,143 @@
+{
+ "env": {
+  "torch": "2.14.0+rocm10.1.0",
+  "triton": "3.8.0",
+  "cuda": true,
+  "hip": "7.16.26385",
+  "device": "AMD Instinct MI300X VF",
+  "arch": "gfx942:sramecc+:xnack-",
+  "cus": 304,
+  "mem_gb": 191.7,
+  "nproc": 20,
+  "python": "3.14.10"
+ },
+ "errors": [],
+ "thresholds": {
+  "seg_min": 97.0,
+  "dmed_max_m": 0.002
+ },
+ "scene": {
+  "mujoco": "3.9.0",
+  "menagerie_repo": "google-deepmind/mujoco_menagerie",
+  "menagerie_sha": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+  "robot": "franka_emika_panda",
+  "manifest_sha256": "a791ec8d03c6ae4da1ea58b8e9c76a3d7039d1214d1474e3258d340069e7cfd3",
+  "fetch": {
+   "dir": "/shared-docker/scratch/85_mujoco/menagerie/franka_emika_panda",
+   "fetched": 68,
+   "bytes": 34307099,
+   "secs": 1.6
+  },
+  "source": "menagerie_panda",
+  "xml": "/shared-docker/scratch/85_mujoco/menagerie/franka_emika_panda/vz85_scene.xml",
+  "compile_s": 0.1,
+  "extent": 4.525660172836666,
+  "znear_m": 0.05,
+  "zfar_m": 30.0,
+  "nq": 44,
+  "nbody": 18,
+  "ngeom": 88,
+  "nmesh": 67,
+  "ncam": 2,
+  "nu": 8,
+  "mesh_faces_total": 136590,
+  "mjb": "/shared-docker/scratch/85_mujoco/scene85.mjb",
+  "T": 137996,
+  "ngeom_sel": 65,
+  "tris_by_type": {
+   "box": 36,
+   "mesh": 134888,
+   "sphere": 960,
+   "cylinder": 128,
+   "capsule": 1024,
+   "ellipsoid": 960
+  },
+  "skipped": [],
+  "cams": [
+   {
+    "id": 0,
+    "name": "vz85_front",
+    "fovy": 55.0,
+    "mode": 0
+   },
+   {
+    "id": 1,
+    "name": "vz85_track",
+    "fovy": 65.0,
+    "mode": 3
+   }
+  ],
+  "load_build_s": 1.8,
+  "qpos_B": 2,
+  "qpos_gen_s": 0.01,
+  "pose_extract_cpu_us_per_env": 18.8,
+  "geom_groups": [
+   0,
+   1,
+   2
+  ]
+ },
+ "backend": "triton",
+ "atomic": 64,
+ "ours_first_s": 0.11,
+ "kill_vs_ref": {
+  "frames": 2,
+  "seg_match_offedge_pct": 100.0,
+  "seg_match_all_px_pct": 99.9878,
+  "cov_mismatch_offedge_pct": 0.0,
+  "edge_px_pct": 14.954,
+  "either_hit_offedge_px": 3167,
+  "depth_px": 3167,
+  "depth_med_m": 2.384185791015625e-07,
+  "depth_p99_m": 1.1920928955078125e-06,
+  "depth_max_m": 0.00014495849609375,
+  "worst_frame_seg_pct": 100.0,
+  "flip_diag_seg_pct": {
+   "none": 100.0,
+   "ud": 8.608,
+   "lr": 62.999
+  },
+  "best_flip": "none",
+  "ref": "osmesa",
+  "ref_s": 0.14
+ },
+ "kill_ours_vs_mjray": {
+  "frames": 2,
+  "seg_match_offedge_pct": 100.0,
+  "seg_match_all_px_pct": 100.0,
+  "cov_mismatch_offedge_pct": 0.0,
+  "edge_px_pct": 14.954,
+  "either_hit_offedge_px": 3167,
+  "depth_px": 3167,
+  "depth_med_m": 9.780751897281448e-08,
+  "depth_p99_m": 4.611781543317761e-07,
+  "depth_max_m": 0.00019952164463965527,
+  "worst_frame_seg_pct": 100.0,
+  "flip_diag_seg_pct": {
+   "none": 100.0,
+   "ud": 8.608,
+   "lr": 62.999
+  },
+  "best_flip": "none"
+ },
+ "kill_ref_vs_mjray": {
+  "frames": 2,
+  "seg_match_offedge_pct": 100.0,
+  "seg_match_all_px_pct": 99.9878,
+  "cov_mismatch_offedge_pct": 0.0,
+  "edge_px_pct": 14.954,
+  "either_hit_offedge_px": 3167,
+  "depth_px": 3167,
+  "depth_med_m": 2.0816899626296959e-07,
+  "depth_p99_m": 8.994161473374618e-07,
+  "depth_max_m": 0.000266373619827176,
+  "worst_frame_seg_pct": 100.0,
+  "flip_diag_seg_pct": {
+   "none": 100.0,
+   "ud": 8.608,
+   "lr": 62.999
+  },
+  "best_flip": "none"
+ },
+ "verdict": "GO"
+}

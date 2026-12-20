@@ -1,0 +1,5 @@
+KILL85 env {'torch': '2.14.0+rocm10.1.0', 'triton': '3.8.0', 'cuda': True, 'hip': '7.16.26385', 'device': 'AMD Instinct MI300X VF', 'arch': 'gfx942:sramecc+:xnack-', 'cus': 304, 'mem_gb': 191.7, 'nproc': 20, 'python': '3.14.10'}
+KILL85 scene menagerie_panda T=137996 geoms=65 by_type={'box': 36, 'mesh': 134888, 'sphere': 960, 'cylinder': 128, 'capsule': 1024, 'ellipsoid': 960} compile 0.1s fetch {'dir': '/shared-docker/scratch/85_mujoco/menagerie/franka_emika_panda', 'fetched': 68, 'bytes': 34307099, 'secs': 1.6}
+KILL85 ours vs osmesa 64x64 seg 100.0% depth med 2.384185791015625e-07 p99 1.1920928955078125e-06 cov 0.0% flips {'none': 100.0, 'ud': 8.608, 'lr': 62.999}
+KILL85 ours vs mj_ray seg 100.0%  osmesa vs mj_ray seg 100.0%
+VZ85_KILL OK backend=triton atomic=64 T=137996

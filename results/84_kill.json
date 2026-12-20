@@ -1,0 +1,286 @@
+{
+ "stage": "kill",
+ "t_start": 1797728456.4631598,
+ "build_log": [
+  {
+   "cmd": "/usr/local/lib/python3.14/dist-packages/_rocm_sdk_devel/bin/hipcc -O3 --offload-arch=gfx942 -ffp-contract=off -std=c++17 -fPIC -shared -o /shared-docker/65-amd-droplet-battery/results/84_build/librender84.so /shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip",
+   "rc": 0,
+   "secs": 1.8,
+   "err": "ursor); hipFree(c->reccap);\n      |                                            ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:645:65: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  645 |   hipFree(c->reccnt); hipFree(c->tilecnt); hipFree(c->tileoff); hipFree(c->cursor); hipFree(c->reccap);\n      |                                                                 ^~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:645:85: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  645 |   hipFree(c->reccnt); hipFree(c->tilecnt); hipFree(c->tileoff); hipFree(c->cursor); hipFree(c->reccap);\n      |                                                                                     ^~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:3: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |   ^~~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:25: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                         ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:46: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                                              ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:67: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                                                                   ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:88: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                                                                                        ^~~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:647:3: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  647 |   hipFree(c->recs);\n      |   ^~~~~~~~~~~~~~~~\n11 warnings generated when compiling for host.\n"
+  }
+ ],
+ "build": {
+  "path": "/shared-docker/65-amd-droplet-battery/results/84_build/librender84.so",
+  "how": "hipcc"
+ },
+ "device": {
+  "name": "AMD Instinct MI300X VF",
+  "arch": "gfx942:sramecc+:xnack-",
+  "cus": 304,
+  "lds_per_block": 65536,
+  "warp": 64,
+  "mem_gb": 191.7,
+  "clock_khz": 2100000
+ },
+ "zero_copy": true,
+ "checks": [
+  {
+   "name": "kill",
+   "res": "32x32",
+   "T": 13,
+   "ref_raster_vs_ray": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 2,
+    "id_mismatch": 2,
+    "id_mismatch_pct": 0.19531,
+    "depth_mismatch": 2,
+    "depth_mismatch_pct": 0.19531,
+    "dmax_same": 1.7763568394002505e-15,
+    "dp999_both": 1.7763568394002505e-15
+   },
+   "raster_t16_reg_vs_mirror": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1805176480805812e-07,
+    "dp999_both": 1.1792896069673375e-07
+   },
+   "raster_t16_reg_vs_ray": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 2,
+    "id_mismatch": 2,
+    "id_mismatch_pct": 0.19531,
+    "depth_mismatch": 2,
+    "depth_mismatch_pct": 0.19531,
+    "dmax_same": 1.1805176436396891e-07,
+    "dp999_both": 1.1792966199042354e-07
+   },
+   "raster_t8_reg_vs_mirror": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1805176480805812e-07,
+    "dp999_both": 1.1792896069673375e-07
+   },
+   "raster_t8_reg_vs_ray": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 2,
+    "id_mismatch": 2,
+    "id_mismatch_pct": 0.19531,
+    "depth_mismatch": 2,
+    "depth_mismatch_pct": 0.19531,
+    "dmax_same": 1.1805176436396891e-07,
+    "dp999_both": 1.1792966199042354e-07
+   },
+   "raster_t8_reg_ids_equal_first": true,
+   "raster_t16_lds_vs_mirror": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1805176480805812e-07,
+    "dp999_both": 1.1792896069673375e-07
+   },
+   "raster_t16_lds_vs_ray": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 2,
+    "id_mismatch": 2,
+    "id_mismatch_pct": 0.19531,
+    "depth_mismatch": 2,
+    "depth_mismatch_pct": 0.19531,
+    "dmax_same": 1.1805176436396891e-07,
+    "dp999_both": 1.1792966199042354e-07
+   },
+   "raster_t16_lds_ids_equal_first": true,
+   "raster_t8_lds_vs_mirror": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1805176480805812e-07,
+    "dp999_both": 1.1792896069673375e-07
+   },
+   "raster_t8_lds_vs_ray": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 2,
+    "id_mismatch": 2,
+    "id_mismatch_pct": 0.19531,
+    "depth_mismatch": 2,
+    "depth_mismatch_pct": 0.19531,
+    "dmax_same": 1.1805176436396891e-07,
+    "dp999_both": 1.1792966199042354e-07
+   },
+   "raster_t8_lds_ids_equal_first": true,
+   "raycast_vs_ray": {
+    "px": 1024,
+    "hits_a": 176,
+    "hits_b": 176,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1805176436396891e-07,
+    "dp999_both": 1.1792896025264454e-07
+   }
+  },
+  {
+   "name": "kill",
+   "res": "192x256",
+   "T": 13,
+   "ref_raster_vs_ray": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11378,
+    "hit_mismatch": 7,
+    "id_mismatch": 13,
+    "id_mismatch_pct": 0.02645,
+    "depth_mismatch": 9,
+    "depth_mismatch_pct": 0.01831,
+    "dmax_same": 1.7763568394002505e-15,
+    "dp999_both": 1.7763568394002505e-15
+   },
+   "raster_t16_reg_vs_mirror": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11381,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1918203490779433e-07,
+    "dp999_both": 1.1906929312743843e-07
+   },
+   "raster_t16_reg_vs_ray": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11378,
+    "hit_mismatch": 7,
+    "id_mismatch": 13,
+    "id_mismatch_pct": 0.02645,
+    "depth_mismatch": 9,
+    "depth_mismatch_pct": 0.01831,
+    "dmax_same": 1.1918203535188354e-07,
+    "dp999_both": 1.191177966264334e-07
+   },
+   "raster_t8_reg_vs_mirror": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11381,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1918203490779433e-07,
+    "dp999_both": 1.1906929312743843e-07
+   },
+   "raster_t8_reg_vs_ray": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11378,
+    "hit_mismatch": 7,
+    "id_mismatch": 13,
+    "id_mismatch_pct": 0.02645,
+    "depth_mismatch": 9,
+    "depth_mismatch_pct": 0.01831,
+    "dmax_same": 1.1918203535188354e-07,
+    "dp999_both": 1.191177966264334e-07
+   },
+   "raster_t8_reg_ids_equal_first": true,
+   "raster_t16_lds_vs_mirror": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11381,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1918203490779433e-07,
+    "dp999_both": 1.1906929312743843e-07
+   },
+   "raster_t16_lds_vs_ray": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11378,
+    "hit_mismatch": 7,
+    "id_mismatch": 13,
+    "id_mismatch_pct": 0.02645,
+    "depth_mismatch": 9,
+    "depth_mismatch_pct": 0.01831,
+    "dmax_same": 1.1918203535188354e-07,
+    "dp999_both": 1.191177966264334e-07
+   },
+   "raster_t16_lds_ids_equal_first": true,
+   "raster_t8_lds_vs_mirror": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11381,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1918203490779433e-07,
+    "dp999_both": 1.1906929312743843e-07
+   },
+   "raster_t8_lds_vs_ray": {
+    "px": 49152,
+    "hits_a": 11381,
+    "hits_b": 11378,
+    "hit_mismatch": 7,
+    "id_mismatch": 13,
+    "id_mismatch_pct": 0.02645,
+    "depth_mismatch": 9,
+    "depth_mismatch_pct": 0.01831,
+    "dmax_same": 1.1918203535188354e-07,
+    "dp999_both": 1.191177966264334e-07
+   },
+   "raster_t8_lds_ids_equal_first": true,
+   "raycast_vs_ray": {
+    "px": 49152,
+    "hits_a": 11378,
+    "hits_b": 11378,
+    "hit_mismatch": 0,
+    "id_mismatch": 0,
+    "id_mismatch_pct": 0.0,
+    "depth_mismatch": 0,
+    "depth_mismatch_pct": 0.0,
+    "dmax_same": 1.1918203535188354e-07,
+    "dp999_both": 1.190693668147169e-07
+   }
+  }
+ ],
+ "ok": true,
+ "secs": 3.6
+}

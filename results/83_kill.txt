@@ -1,0 +1,8 @@
+KILL83 env {'torch': '2.14.0+rocm10.1.0', 'triton': '3.8.0', 'cuda': True, 'hip': '7.16.26385', 'device': 'AMD Instinct MI300X VF', 'arch': 'gfx942:sramecc+:xnack-', 'cus': 304, 'mem_gb': 191.7}
+KILL83 atomic64 tri1         32x32    bad_na 0 amb 0 dmax 2.25e-07 vs_torch {'depth_bitexact_pct': 100.0, 'seg_diff': 0, 'depth_maxdiff': 0.0, 'rgb_maxdiff': 0, 'cov_diff': 0} 4.19s ok
+KILL83 atomic64 tri1         192x256  bad_na 0 amb 1 dmax 3.02e-07 vs_torch {'depth_bitexact_pct': 100.0, 'seg_diff': 0, 'depth_maxdiff': 0.0, 'rgb_maxdiff': 0, 'cov_diff': 0} 0.0s ok
+KILL83 atomic64 cube         32x32    bad_na 0 amb 0 dmax 5.86e-07 vs_torch {'depth_bitexact_pct': 99.70703125, 'seg_diff': 0, 'depth_maxdiff': 4.76837158203125e-07, 'rgb_maxdiff': 0, 'cov_diff': 0} 0.0s ok
+KILL83 atomic64 cube         192x256  bad_na 0 amb 6 dmax 8.53e-07 vs_torch {'depth_bitexact_pct': 100.0, 'seg_diff': 0, 'depth_maxdiff': 0.0, 'rgb_maxdiff': 0, 'cov_diff': 0} 0.0s ok
+KILL83 atomic64 cube_nocull  32x32    bad_na 0 amb 0 dmax 5.86e-07 vs_torch {'depth_bitexact_pct': 99.70703125, 'seg_diff': 0, 'depth_maxdiff': 4.76837158203125e-07, 'rgb_maxdiff': 0, 'cov_diff': 0} 0.0s ok
+KILL83 atomic64 cube_nocull  192x256  bad_na 0 amb 6 dmax 8.53e-07 vs_torch {'depth_bitexact_pct': 100.0, 'seg_diff': 0, 'depth_maxdiff': 0.0, 'rgb_maxdiff': 0, 'cov_diff': 0} 0.0s ok
+VZ83_KILL OK atomic=64
