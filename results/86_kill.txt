@@ -1,0 +1,5 @@
+KILL86 lib {'path': '/shared-docker/65-amd-droplet-battery/results/86_lib/84_build/librender84.so', 'how': 'hipcc'} zero_copy True
+KILL86 scene menagerie_panda T=137996 geoms=65
+KILL86 full vs osmesa 64x64 seg 100.0% depth med 2.384185791015625e-07 p99 1.1920928955078125e-06 cov 0.0% flips none
+KILL86 fixed vs osmesa 64x64 seg 100.0% depth med 2.384185791015625e-07 p99 1.1920928955078125e-06 cov 0.0% flips none
+VZ86_KILL OK

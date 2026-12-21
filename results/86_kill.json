@@ -1,0 +1,112 @@
+{
+ "errors": [],
+ "thresholds": {
+  "seg_min": 97.0,
+  "dmed_max_m": 0.002
+ },
+ "build_log": [
+  {
+   "cmd": "/usr/local/lib/python3.14/dist-packages/_rocm_sdk_devel/bin/hipcc -O3 --offload-arch=gfx942 -ffp-contract=off -std=c++17 -fPIC -shared -o /shared-docker/65-amd-droplet-battery/results/86_lib/84_build/librender84.so /shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip",
+   "rc": 0,
+   "secs": 1.7,
+   "err": "ursor); hipFree(c->reccap);\n      |                                            ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:645:65: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  645 |   hipFree(c->reccnt); hipFree(c->tilecnt); hipFree(c->tileoff); hipFree(c->cursor); hipFree(c->reccap);\n      |                                                                 ^~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:645:85: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  645 |   hipFree(c->reccnt); hipFree(c->tilecnt); hipFree(c->tileoff); hipFree(c->cursor); hipFree(c->reccap);\n      |                                                                                     ^~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:3: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |   ^~~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:25: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                         ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:46: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                                              ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:67: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                                                                   ^~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:646:88: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  646 |   hipFree(c->overflow); hipFree(c->entries); hipFree(c->recbase); hipFree(c->viewtot); hipFree(c->viewbase);\n      |                                                                                        ^~~~~~~~~~~~~~~~~~~~\n/shared-docker/65-amd-droplet-battery/84_hip_render/render84.hip:647:3: warning: ignoring return value of type 'hipError_t' declared with 'nodiscard' attribute [-Wunused-value]\n  647 |   hipFree(c->recs);\n      |   ^~~~~~~~~~~~~~~~\n11 warnings generated when compiling for host.\n"
+  }
+ ],
+ "build": {
+  "path": "/shared-docker/65-amd-droplet-battery/results/86_lib/84_build/librender84.so",
+  "how": "hipcc"
+ },
+ "device": {
+  "name": "AMD Instinct MI300X VF",
+  "arch": "gfx942:sramecc+:xnack-",
+  "cus": 304,
+  "lds_per_block": 65536,
+  "warp": 64,
+  "mem_gb": 191.7,
+  "clock_khz": 2100000
+ },
+ "zero_copy": true,
+ "scene": {
+  "mujoco": "3.9.0",
+  "menagerie_repo": "google-deepmind/mujoco_menagerie",
+  "menagerie_sha": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+  "robot": "franka_emika_panda",
+  "manifest_sha256": "a791ec8d03c6ae4da1ea58b8e9c76a3d7039d1214d1474e3258d340069e7cfd3",
+  "fetch": {
+   "dir": "/shared-docker/scratch/86_hip_mujoco/menagerie/franka_emika_panda",
+   "fetched": 68,
+   "bytes": 34307099,
+   "secs": 1.5
+  },
+  "source": "menagerie_panda",
+  "xml": "/shared-docker/scratch/86_hip_mujoco/menagerie/franka_emika_panda/vz85_scene.xml",
+  "compile_s": 0.11,
+  "extent": 4.525660172836666,
+  "znear_m": 0.05,
+  "zfar_m": 30.0,
+  "nq": 44,
+  "nbody": 18,
+  "ngeom": 88,
+  "nmesh": 67,
+  "ncam": 2,
+  "nu": 8,
+  "mesh_faces_total": 136590,
+  "mjb": "/shared-docker/scratch/86_hip_mujoco/scene85.mjb",
+  "T": 137996,
+  "ngeom_sel": 65,
+  "tris_by_type": {
+   "box": 36,
+   "mesh": 134888,
+   "sphere": 960,
+   "cylinder": 128,
+   "capsule": 1024,
+   "ellipsoid": 960
+  },
+  "qpos_B": 2,
+  "pose_extract_cpu_us_per_env": 19.23,
+  "setup_s": 1.8
+ },
+ "kill_full": {
+  "frames": 2,
+  "seg_match_offedge_pct": 100.0,
+  "seg_match_all_px_pct": 99.8779,
+  "cov_mismatch_offedge_pct": 0.0,
+  "edge_px_pct": 14.954,
+  "either_hit_offedge_px": 3167,
+  "depth_px": 3167,
+  "depth_med_m": 2.384185791015625e-07,
+  "depth_p99_m": 1.1920928955078125e-06,
+  "depth_max_m": 0.00014495849609375,
+  "worst_frame_seg_pct": 100.0,
+  "flip_diag_seg_pct": {
+   "none": 100.0,
+   "ud": 8.608,
+   "lr": 62.999
+  },
+  "best_flip": "none",
+  "ref": "osmesa",
+  "mode": "full"
+ },
+ "kill_fixed": {
+  "frames": 2,
+  "seg_match_offedge_pct": 100.0,
+  "seg_match_all_px_pct": 99.8779,
+  "cov_mismatch_offedge_pct": 0.0,
+  "edge_px_pct": 14.954,
+  "either_hit_offedge_px": 3167,
+  "depth_px": 3167,
+  "depth_med_m": 2.384185791015625e-07,
+  "depth_p99_m": 1.1920928955078125e-06,
+  "depth_max_m": 0.00014495849609375,
+  "worst_frame_seg_pct": 100.0,
+  "flip_diag_seg_pct": {
+   "none": 100.0,
+   "ud": 8.608,
+   "lr": 62.999
+  },
+  "best_flip": "none",
+  "ref": "osmesa",
+  "mode": "fixed"
+ },
+ "verdict": "GO"
+}
